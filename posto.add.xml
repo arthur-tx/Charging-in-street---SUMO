@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-04-23T15:39:07.676391-03:00 by Eclipse SUMO netedit v1_26_0+1332-ff910ea15c9
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- StoppingPlaces -->
+    <chargingStation id="cs_1" lane="E0_0" startPos="18.49" endPos="28.49" power="100000" efficiency="0.95"/>
+</additional>
