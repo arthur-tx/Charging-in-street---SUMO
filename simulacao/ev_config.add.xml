@@ -1,0 +1,7 @@
+<additional>
+    <vType id="carro_eletrico" vClass="passenger" emissionClass="Energy/unknown">
+        <param key="has.battery.device" value="true"/>
+        <param key="device.battery.capacity" value="40000"/>
+        <param key="device.battery.chargeLevel" value="20000"/>
+    </vType>
+</additional>
